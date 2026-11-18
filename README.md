@@ -1,33 +1,27 @@
-<h1 align="center">📱 Calculadora de BTUs (Meu Primeiro App Mobile)</h1>
+<h1 align="center">🌐 Calculadora de BTUs (Versão Web)</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Kotlin-0095D5?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
-  <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Status-Concluído-success?style=flat-square" alt="Status" />
 </p>
 
 ---
 
 ### 🚀 Sobre o Projeto
-Este é o meu **primeiro projeto oficial** desenvolvido para a plataforma Android! Trata-se de uma aplicação nativa voltada para o dimensionamento de aparelhos de ar-condicionado, convertendo de forma dinâmica valores de **BTUs para metros quadrados ($m^2$)** em tempo real à medida que o usuário interage com o teclado.
-
-Desenvolver este aplicativo foi um marco fundamental na minha jornada de transição para a tecnologia e na consolidação dos meus estudos em desenvolvimento mobile.
+Esta é uma versão web da **Calculadora de BTUs**, desenvolvida em **HTML** (e tecnologias web essenciais). O objetivo da página é fornecer uma ferramenta prática e acessível diretamente pelo navegador para calcular de forma rápida a potência necessária de ar-condicionado com base no ambiente.
 
 ---
 
-### ✨ O que aprendi e apliquei neste projeto
-* **Jetpack Compose:** Construção de interfaces reativas utilizando componentes modernos do Android (como `Column`, `TextField`, `Text` e `Surface`).
-* **Gerenciamento de Estado:** Uso de `remember` e `mutableStateOf` para garantir que a tela reaja instantaneamente às entradas do usuário.
-* **Lógica e Validação:** Implementação de regras para conversão matemática (`/ 600`), tratamento de erros para entradas vazias ou inválidas, e formatação de strings com duas casas decimais (`%.2f`).
-* **Experiência do Usuário (UX):** Configuração de teclado numérico dedicado e ação de conclusão (`ImeAction.Done`).
+### ✨ Funcionalidades
+* **Acesso Direto:** Funciona em qualquer navegador web sem necessidade de instalação prévia.
+* **Interface Simples e Intuitiva:** Campos organizados para facilitar a seleção de potências em BTUs e visualização da área correspondente em metros quadrados ($m^2$).
 
 ---
 
 ### 💻 Tecnologias Utilizadas
-* **Linguagem:** Kotlin
-* **UI Toolkit:** Jetpack Compose (Material 3)
-* **IDE:** Android Studio
+* **HTML5:** Estruturação da página e dos elementos de entrada.
+* **JavaScript / CSS:** (Conforme aplicado no seu código para interatividade e estilização).
 
 ---
 
@@ -35,4 +29,4 @@ Desenvolver este aplicativo foi um marco fundamental na minha jornada de transi�
 
 1. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/thiagoyagame/Calculadora-BTUs.git](https://github.com/thiagoyagame/Calculadora-BTUs.git)
+   git clone [https://github.com/thiagoyagame/Calculadora-BTUs-em-html.git](https://github.com/thiagoyagame/Calculadora-BTUs-em-html.git)
