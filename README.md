@@ -21,7 +21,7 @@ Esta é uma versão web da **Calculadora de BTUs**, desenvolvida em **HTML** (e 
 
 ### 💻 Tecnologias Utilizadas
 * **HTML5:** Estruturação da página e dos elementos de entrada.
-* **JavaScript / CSS:** (Conforme aplicado no seu código para interatividade e estilização).
+* **JavaScript:** Leitura do formulário e cálculo da área (600 BTUs por m²), sem recarregar a página.
 
 ---
 
@@ -29,4 +29,6 @@ Esta é uma versão web da **Calculadora de BTUs**, desenvolvida em **HTML** (e 
 
 1. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/thiagoyagame/Calculadora-BTUs-em-html.git](https://github.com/thiagoyagame/Calculadora-BTUs-em-html.git)
+   git clone https://github.com/thiagoyagame/Calculadora-BTUs-em-html.git
+   ```
+2. **Abra `btus.html`** no navegador. Não precisa instalar nada.
